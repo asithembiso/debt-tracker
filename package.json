@@ -1,0 +1,20 @@
+{
+  "name": "debt-tracker",
+  "version": "1.0.0",
+  "description": "Debt tracking and analysis dashboard with snowball and avalanche payoff strategies",
+  "scripts": {
+    "install-client": "cd client && npm install",
+    "install-server": "cd server && npm install",
+    "install-all": "npm run install-client && npm run install-server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["debt", "finance", "calculator", "snowball", "avalanche"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
